@@ -1,0 +1,21 @@
+@mixin ul-box {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+@mixin flexbox($gap) {
+  display: flex;
+  align-items: center;
+  gap: $gap;
+}
+@mixin flex-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@mixin background($img) {
+  background-image: $img;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}

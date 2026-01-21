@@ -1,0 +1,53 @@
+@use "./mixin" as m;
+.header-boxs {
+  @include m.flex-box;
+}
+.logos-box {
+  @include m.flexbox(64px);
+}
+.logos-box_int {
+  border: none;
+  border-radius: 33px;
+  outline: none;
+  width: 140px;
+  height: 33px;
+  padding: 4px 25px 6px;
+  background-color: #78c600;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  margin-top: 15px;
+  @include m.flexbox(10px);
+  &::before {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    @include m.background(url(../images/search.svg));
+  }
+  &::placeholder {
+    color: #fff;
+  }
+}
+.navbar-ul {
+  @include m.ul-box;
+  @include m.flexbox(64px);
+}
+.navbar-ul_li__site {
+  text-decoration-line: none;
+  color: #fff;
+}
+.sites {
+  @include m.flexbox(20px);
+  &::after {
+    width: 24px;
+    height: 16px;
+    content: "";
+    display: inline-block;
+    @include m.background(url("../images/menu.svg"));
+  }
+}
+.sitess:hover {
+  padding-bottom: 5px;
+  border-bottom: 3px solid #62a101;
+}
